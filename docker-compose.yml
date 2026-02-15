@@ -1,0 +1,11 @@
+services:
+  laravel:
+    build: .
+    ports:
+      - "8080:80"
+    volumes:
+      - .:/var/www/html
+    environment:
+      - APP_ENV=local
+      - APP_DEBUG=true
+    container_name: simple-laravel-app
